@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGate</string>
+    <string name="tagline">Set a limit. Keep your focus.</string>
+
+    <!-- Durations -->
+    <string name="duration_h_min">%1$d h %2$d min</string>
+    <string name="duration_h">%1$d h</string>
+    <string name="duration_min">%1$d min</string>
+    <string name="duration_sec">%1$d sec</string>
+    <plurals name="spoken_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="spoken_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="spoken_seconds">
+        <item quantity="one">%d second</item>
+        <item quantity="other">%d seconds</item>
+    </plurals>
+
+    <!-- Today -->
+    <string name="today_title">Today</string>
+    <string name="today_empty_title">No limits yet</string>
+    <string name="today_empty_body">Pick an app that pulls you in and give it a daily limit. FocusGate will step in when the time is up.</string>
+    <string name="today_add_app">Add an app</string>
+    <string name="row_limit">Limit %1$s</string>
+    <string name="row_left">%1$s left</string>
+    <string name="row_reached">Limit reached</string>
+    <string name="row_used">%1$s used</string>
+    <string name="row_edit_hint">Edit limit</string>
+    <string name="row_under_minute">Under a minute left</string>
+    <string name="protection_nousage_body_first">FocusGate needs usage access to see which app you\'re using. Set it up and you\'re ready to add your first limit.</string>
+    <string name="row_description">%1$s. Limit %2$s. %3$s used. %4$s left.</string>
+    <string name="row_description_reached">%1$s. Limit %2$s. Limit reached for today.</string>
+    <string name="snackbar_removed">Removed the limit for %1$s</string>
+    <string name="snackbar_undo">Undo</string>
+
+    <!-- Protection -->
+    <string name="protection_active_title">Protection is on</string>
+    <string name="protection_active_body">FocusGate will step in when a limit runs out.</string>
+    <string name="protection_idle_title">Ready to go</string>
+    <string name="protection_idle_body">Add an app and FocusGate will start watching its time.</string>
+    <string name="protection_reminder_title">Reminders only</string>
+    <string name="protection_reminder_body">FocusGate counts your time but can\'t cover an app yet. You\'ll get a notification instead of the gate.</string>
+    <string name="protection_reminder_action">Allow display over other apps</string>
+    <string name="protection_counting_title">Counting only</string>
+    <string name="protection_counting_body">FocusGate counts your time, but nothing will interrupt you when a limit runs out. Display over other apps and notifications are both off.</string>
+    <string name="protection_nousage_title">Protection is off</string>
+    <string name="protection_nousage_body">Usage access is off, so FocusGate can\'t see which app you\'re using. Your limits are saved, but nothing is being counted or enforced.</string>
+    <string name="protection_nousage_action">Restore usage access</string>
+    <string name="protection_stopped_title">Protection paused</string>
+    <string name="protection_stopped_body">FocusGate isn\'t running in the background, so limits aren\'t being enforced.</string>
+    <string name="protection_stopped_action">Turn protection on</string>
+    <string name="protection_setup_action">Set up</string>
+
+    <!-- Setup -->
+    <string name="setup_title">Set up FocusGate</string>
+    <string name="setup_intro">FocusGate needs two permissions from Android. Everything stays on your phone: no internet access, no account.</string>
+    <string name="setup_done">On</string>
+    <string name="setup_needed">Needed</string>
+    <string name="setup_optional">Optional</string>
+    <string name="setup_usage_title">Usage access</string>
+    <string name="setup_usage_body">Lets FocusGate see which app is in front and for how long, so it can count your time. It doesn\'t read what\'s inside any app.</string>
+    <string name="setup_overlay_title">Display over other apps</string>
+    <string name="setup_overlay_body">Lets FocusGate show the gate on top of an app when its limit runs out. Without it you\'ll only get a reminder notification.</string>
+    <string name="setup_notif_title">Notifications</string>
+    <string name="setup_notif_body">Shows the \"protection is on\" notice Android requires, and reminders if you skip the overlay.</string>
+    <string name="setup_open_settings">Open Settings</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_back">Back</string>
+    <string name="dialog_cancel">Not now</string>
+    <!-- The switch is labelled differently on each phone (Samsung: "Allow permission"), so don't quote its label. -->
+    <string name="dialog_usage_title">Turn on usage access</string>
+    <string name="dialog_usage_body">Android will open its usage access page. Find FocusGate, switch it on, then come back here.</string>
+    <string name="dialog_overlay_title">Turn on display over other apps</string>
+    <string name="dialog_overlay_body">Android will open a page for FocusGate. Switch it on, then come back here.</string>
+    <string name="dialog_notif_title">Allow notifications?</string>
+    <string name="dialog_notif_body">Android will ask for permission. FocusGate uses notifications for its \"protection is on\" notice and for reminders.</string>
+
+    <!-- Add app -->
+    <string name="add_title">Choose an app</string>
+    <string name="add_search">Search apps</string>
+    <string name="add_search_clear">Clear search</string>
+    <string name="add_no_results">No apps match \"%1$s\"</string>
+    <string name="add_loading">Loading your apps</string>
+    <string name="add_already">Limit set: %1$s</string>
+    <string name="add_used_today">Already used today: %1$s</string>
+    <string name="navigate_back">Back</string>
+
+    <!-- Limit sheet -->
+    <string name="limit_title">Daily limit</string>
+    <string name="limit_decrease">Decrease limit</string>
+    <string name="limit_increase">Increase limit</string>
+    <string name="limit_presets">Quick picks</string>
+    <string name="limit_resets">Your time resets at midnight.</string>
+    <string name="limit_used_today">You\'ve used %1$s today.</string>
+    <string name="limit_save">Save limit</string>
+    <string name="limit_remove">Remove limit</string>
+    <string name="limit_value_description">Limit %1$s</string>
+
+    <!-- Gate -->
+    <string name="gate_pane_title">FocusGate: time\'s up</string>
+    <string name="gate_heading">Time\'s up for today</string>
+    <string name="gate_message">You\'ve used your %1$s on %2$s today.</string>
+    <string name="gate_reset">Your time resets at midnight.</string>
+    <string name="gate_home">Back to home</string>
+
+    <!-- Notifications -->
+    <string name="channel_protection">Protection status</string>
+    <string name="channel_reminders">Limit reminders</string>
+    <string name="notif_active_title">Protection is on</string>
+    <plurals name="notif_active_text">
+        <item quantity="one">Watching %d app</item>
+        <item quantity="other">Watching %d apps</item>
+    </plurals>
+    <string name="notif_reminder_title">Reminders only</string>
+    <string name="notif_reminder_text">Allow display over other apps to turn on the gate.</string>
+    <string name="notif_nousage_title">Protection is off</string>
+    <string name="notif_nousage_text">Usage access was turned off. Tap to restore it.</string>
+    <string name="notif_reminder_limit_title">%1$s limit reached</string>
+
+    <!-- Tabs and screens (glass redesign) -->
+    <string name="tab_today">Today</string>
+    <string name="tab_activity">Activity</string>
+    <string name="tab_settings">Settings</string>
+    <string name="today_limits_header">DAILY LIMITS</string>
+    <string name="row_limit_left">Limit %1$s · %2$s</string>
+
+    <string name="activity_title">Activity</string>
+    <string name="activity_empty_title">Nothing to show yet</string>
+    <string name="activity_empty_body">Once you add an app, the time you spend in it today shows up here.</string>
+    <string name="activity_total_label">On limited apps today</string>
+    <string name="activity_by_app">BY APP</string>
+    <string name="activity_none_reached">No limits reached</string>
+    <string name="activity_used_of">%1$s of %2$s</string>
+    <string name="activity_row_description">%1$s. %2$s used of a %3$s limit.</string>
+    <plurals name="activity_apps">
+        <item quantity="one">across %d app</item>
+        <item quantity="other">across %d apps</item>
+    </plurals>
+    <plurals name="activity_reached">
+        <item quantity="one">%d limit reached</item>
+        <item quantity="other">%d limits reached</item>
+    </plurals>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_protection">PROTECTION</string>
+    <string name="settings_protection_note">These are Android permissions. FocusGate opens Android\'s own settings page for each one.</string>
+    <string name="settings_appearance">APPEARANCE</string>
+    <string name="settings_reduce_glass">Reduce glass effects</string>
+    <string name="settings_reduce_glass_body">Plain tinted panels instead of blur. Lighter on older phones and the battery.</string>
+    <string name="settings_about">ABOUT</string>
+    <string name="settings_about_body">Everything stays on your phone: no internet access, no account.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_off">Off</string>
+
+    <string name="toast_limit_set">Limit set for %1$s</string>
+    <string name="toast_limit_updated">Limit updated for %1$s</string>
+
+    <!-- Set daily limit sheet -->
+    <string name="limit_sheet_title">Set daily limit</string>
+    <string name="limit_set">Set limit</string>
+    <string name="limit_cancel">Cancel</string>
+    <string name="limit_too_short">Choose at least 1 minute</string>
+    <string name="wheel_hours_name">Hours</string>
+    <string name="wheel_minutes_name">Minutes</string>
+    <string name="wheel_minutes_label">min</string>
+    <plurals name="wheel_hours_label">
+        <item quantity="one">hour</item>
+        <item quantity="other">hours</item>
+    </plurals>
+    <string name="wheel_hours_increase">Increase hours</string>
+    <string name="wheel_hours_decrease">Decrease hours</string>
+    <string name="wheel_minutes_increase">Increase minutes</string>
+    <string name="wheel_minutes_decrease">Decrease minutes</string>
+</resources>

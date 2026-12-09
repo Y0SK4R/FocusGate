@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#2E6F69</color>
+    <!-- Near-black teal ground: what shows for the first frame, before Compose draws the aurora. -->
+    <color name="window_background">#0E1514</color>
+</resources>
